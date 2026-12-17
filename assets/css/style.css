@@ -357,15 +357,14 @@ h1 em {
   font-size: 18px;
 }
 
+
 .intro {
   max-width: 1500px;
   margin: auto;
 }
 
-/* INTRO - HOME */
-
 .intro.section-padding {
-  padding: 65px 8% 75px;
+  padding: 65px 8%;
 }
 
 .intro-content {
@@ -380,7 +379,7 @@ h1 em {
 }
 
 .intro-text {
-  padding-bottom: 10px;
+  padding-bottom: 0;
 }
 
 .intro-text p {
@@ -388,6 +387,8 @@ h1 em {
   max-width: 430px;
   margin-bottom: 30px;
 }
+
+
 
 /* TEXT LINKS */
 
