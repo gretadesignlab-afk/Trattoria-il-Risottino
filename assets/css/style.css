@@ -1108,3 +1108,11 @@ h1 em {
 .designer-credit:hover {
   color: #ffffff;
 }
+
+.brand-logo {
+  display: block;
+  width: 190px;
+  max-height: 75px;
+  height: auto;
+  object-fit: contain;
+}
