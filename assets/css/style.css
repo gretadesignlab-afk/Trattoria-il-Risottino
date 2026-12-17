@@ -362,6 +362,13 @@ h1 em {
   margin: auto;
 }
 
+/* INTRO - HOME */
+
+.intro.section-padding {
+  padding-top: 65px;
+  padding-bottom: 75px;
+}
+
 .intro-content {
   display: grid;
   grid-template-columns: 1.3fr .7fr;
